@@ -203,3 +203,4 @@ elif menu == "人员综合信息":
     """, sqlite3.connect(DB_PATH))
 
     st.dataframe(df, use_container_width=True)
+
